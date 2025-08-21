@@ -1,2 +1,7 @@
 hi my name is divij
 dii
+working area, staging area and local repo
+we use add command to transfer file from working area to staging area.
+we use commit command with -M to transfer files from staging area to local repo
+and finally we use push command to push files from local to remote repo.
+need to learn branches in git i feel do a course on git it will be necessaronce you learn that course git will get imprinted in your mind forever.
